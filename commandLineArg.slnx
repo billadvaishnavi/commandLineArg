@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="commandLineArg/commandLineArg.csproj" />
+  <Project Path="FuncArray/FuncArray.csproj" Id="558afd1f-44b1-44bd-97a3-7f4042301da0" />
+  <Project Path="Poc_Constructor_boxing_unboxing/Poc_Constructor_boxing_unboxing.csproj" Id="d7bbb485-82dd-42de-9f57-7ffc2d3810dd" />
+</Solution>
